@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eu Te Amo ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Tela Inicial -->
+    <div id="splash-screen">
+        <div class="splash-content">
+            <div class="funny-photo-container">
+                <img src="foto15.jpeg" alt="Foto Zuada" class="funny-photo">
+                <div class="funny-text">OLHA ESSA FOTO! 😂</div>
+                <div class="funny-subtext">Mas eu te amo do mesmo jeito 💜</div>
+            </div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+            <p class="splash-subtitle">Preparando surpresa em 3... 2... 1... ✨</p>
+        </div>
+    </div>
+
+    <!-- Cursor Personalizado -->
+    <div class="custom-cursor"></div>
+
+    <!-- Partículas de Fundo -->
+    <div id="particles"></div>
+    
+    <!-- Flores Caindo -->
+    <div id="falling-flowers"></div>
+
+    <!-- Estrelas Brilhando -->
+    <div id="stars"></div>
+
+    <!-- Controle de Música -->
+    <div class="music-control">
+        <button id="music-toggle" title="Tocar música">🎵</button>
+    </div>
+
+    <!-- Conteúdo Principal -->
+    <div id="main-content" style="display: none;">
+        
+        <!-- Seção Hero -->
+        <section class="hero">
+            <h1 class="main-title glow-text">Eu Te Amo ❤️</h1>
+            <div class="typing-text" id="typing-text"></div>
+            <button class="neon-button" id="hearts-rain-btn">💜 Chuva de Corações</button>
+        </section>
+
+        <!-- Declaração -->
+        <section class="declaration">
+            <div class="container">
+                <h2 class="section-title glow-text">Minha Declaração</h2>
+                <div class="declaration-text">
+                    <p>Mesmo sem nunca termos nos encontrado pessoalmente, você conquistou meu coração de uma forma que eu nunca imaginei ser possível. A distância física não diminui em nada o amor que sinto por você.</p>
+                    <p>Cada mensagem sua ilumina meu dia, cada chamada é um momento especial que guardo com carinho. Você me faz acreditar que o amor verdadeiro não precisa de proximidade física para ser real e intenso.</p>
+                    <p>Prometo que um dia estaremos juntos pessoalmente, e esse será o dia mais feliz da minha vida. Até lá, saiba que você é a dona do meu coração, hoje e sempre. Te amo infinitamente! 💜</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contador de Tempo -->
+        <section class="time-counter">
+            <div class="container">
+                <h2 class="section-title glow-text">Nosso Tempo Juntos</h2>
+                <div class="counter-grid">
+                    <div class="counter-item">
+                        <span class="counter-number" id="days">0</span>
+                        <span class="counter-label">Dias</span>
+                    </div>
+                    <div class="counter-item">
+                        <span class="counter-number" id="hours">0</span>
+                        <span class="counter-label">Horas</span>
+                    </div>
+                    <div class="counter-item">
+                        <span class="counter-number" id="minutes">0</span>
+                        <span class="counter-label">Minutos</span>
+                    </div>
+                    <div class="counter-item">
+                        <span class="counter-number" id="seconds">0</span>
+                        <span class="counter-label">Segundos</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 15 Motivos -->
+        <section class="reasons">
+            <div class="container">
+                <h2 class="section-title glow-text">15 Motivos Pelos Quais Eu Te Amo</h2>
+                <div class="reasons-grid" id="reasons-grid"></div>
+            </div>
+        </section>
+
+        <!-- Galeria de Imagens -->
+        <section class="gallery">
+            <div class="container">
+                <h2 class="section-title glow-text">Nossa História em Imagens</h2>
+                <div class="gallery-grid" id="gallery-grid"></div>
+                <div class="slideshow">
+                    <button class="slide-btn prev" id="prev-slide">❮</button>
+                    <div class="slideshow-container" id="slideshow"></div>
+                    <button class="slide-btn next" id="next-slide">❯</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção: Quem Te Ama -->
+        <section class="my-photos">
+            <div class="container">
+                <h2 class="section-title glow-text">Quem Te Ama 💜</h2>
+                <p class="my-photos-subtitle">Esse sou eu, apaixonado por você ✨</p>
+                <div class="my-photos-grid">
+                    <div class="my-photo-card scroll-reveal">
+                        <img src="eu1.jpeg" alt="Eu 1">
+                        <div class="my-photo-caption">Pensando em você 💭</div>
+                    </div>
+                    <div class="my-photo-card scroll-reveal">
+                        <img src="eu2.jpeg" alt="Eu 2">
+                        <div class="my-photo-caption">Sorrindo por você 😊</div>
+                    </div>
+                    <div class="my-photo-card scroll-reveal">
+                        <img src="eu3.jpeg" alt="Eu 3">
+                        <div class="my-photo-caption">Te amando sempre 💜</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Promessas -->
+        <section class="promises">
+            <div class="container">
+                <h2 class="section-title glow-text">Minhas Promessas Para Você</h2>
+                <div class="promises-list">
+                    <div class="promise-item">💜 Amar você todos os dias da minha vida</div>
+                    <div class="promise-item">🌟 Fazer você sorrir sempre que possível</div>
+                    <div class="promise-item">🤝 Estar ao seu lado mesmo à distância</div>
+                    <div class="promise-item">🎉 Celebrar cada conquista sua como se fosse minha</div>
+                    <div class="promise-item">🌹 Surpreender você com mensagens de carinho</div>
+                    <div class="promise-item">💫 Um dia nos encontrarmos pessoalmente</div>
+                    <div class="promise-item">✈️ Fazer esse amor virtual se tornar real</div>
+                    <div class="promise-item">💍 Construir um futuro incrível ao seu lado</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Jogos -->
+        <section class="games">
+            <div class="container">
+                <h2 class="section-title glow-text">Joguinhos do Amor</h2>
+                
+                <!-- Jogo da Memória -->
+                <div class="game-container">
+                    <h3>💜 Jogo da Memória</h3>
+                    <div class="memory-game" id="memory-game"></div>
+                    <button class="neon-button" id="reset-memory">Reiniciar</button>
+                </div>
+
+                <!-- Quiz Romântico -->
+                <div class="game-container">
+                    <h3>💜 Quiz Romântico</h3>
+                    <div id="quiz-container"></div>
+                </div>
+
+                <!-- Clique nos Corações -->
+                <div class="game-container">
+                    <h3>💜 Caça Corações</h3>
+                    <p>Clique nos corações que aparecem! Tempo: <span id="game-time">30</span>s</p>
+                    <p>Pontos: <span id="game-score">0</span></p>
+                    <div class="heart-game" id="heart-game"></div>
+                    <button class="neon-button" id="start-heart-game">Começar</button>
+                </div>
+
+                <!-- Jogo de Piano -->
+                <div class="game-container">
+                    <h3>🎹 Piano do Amor</h3>
+                    <p class="piano-instructions">Pressione as teclas quando as notas chegarem na linha! 💜</p>
+                    <p class="piano-instructions-mobile">No celular: Toque nas colunas quando as notas chegarem! 📱</p>
+                    <div class="piano-controls">
+                        <label for="song-select">Escolha a música:</label>
+                        <select id="song-select" class="song-selector">
+                            <option value="0">Música 1</option>
+                            <option value="1">Música 2</option>
+                            <option value="2">Música 3</option>
+                        </select>
+                        <button class="neon-button" id="start-piano-game">Começar</button>
+                    </div>
+                    <div class="piano-stats">
+                        <span>Pontos: <span id="piano-score">0</span></span>
+                        <span>Combo: <span id="piano-combo">0</span>x</span>
+                        <span>Acertos: <span id="piano-hits">0</span>/<span id="piano-total">0</span></span>
+                    </div>
+                    <div class="piano-game" id="piano-game">
+                        <div class="piano-lane" data-key="a" data-lane="0">
+                            <div class="piano-key-label">A</div>
+                            <div class="piano-hit-line"></div>
+                        </div>
+                        <div class="piano-lane" data-key="s" data-lane="1">
+                            <div class="piano-key-label">S</div>
+                            <div class="piano-hit-line"></div>
+                        </div>
+                        <div class="piano-lane" data-key="d" data-lane="2">
+                            <div class="piano-key-label">D</div>
+                            <div class="piano-hit-line"></div>
+                        </div>
+                        <div class="piano-lane" data-key="f" data-lane="3">
+                            <div class="piano-key-label">F</div>
+                            <div class="piano-hit-line"></div>
+                        </div>
+                    </div>
+                    <div class="piano-result" id="piano-result"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Botão Mensagem Secreta -->
+        <section class="secret-section">
+            <button class="neon-button pulse" id="secret-btn">💌 Mensagem Secreta</button>
+        </section>
+
+    </div>
+
+    <!-- Modal Mensagem Secreta -->
+    <div id="secret-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 class="glow-text">Mensagem Secreta 💜</h2>
+            <p class="secret-message">
+                Você é a pessoa mais especial que já conheci, mesmo sem nunca termos nos visto pessoalmente. 
+                Cada conversa, cada chamada, cada mensagem... tudo isso construiu um amor verdadeiro e profundo no meu coração.
+                <br><br>
+                A distância não importa quando o sentimento é real. E o que sinto por você é mais real do que qualquer coisa. 
+                Você me completa de uma forma que eu nem sabia que era possível.
+                <br><br>
+                Mal posso esperar pelo dia em que finalmente vou te abraçar pessoalmente e olhar nos seus olhos. 
+                Até lá, saiba que você é meu mundo, minha razão de sorrir, meu amor verdadeiro.
+                <br><br>
+                Te amo mais do que as palavras podem expressar! 
+                <br><br>
+                Para sempre seu,<br>
+                Com todo meu amor 💜✨
+            </p>
+        </div>
+    </div>
+
+    <!-- Modal Imagem Fullscreen -->
+    <div id="image-modal" class="modal">
+        <span class="close-image">&times;</span>
+        <img class="modal-image" id="modal-img">
+        <div class="modal-caption" id="modal-caption"></div>
+    </div>
+
+    <!-- Confetes -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
